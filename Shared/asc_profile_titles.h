@@ -1,0 +1,4 @@
+#ifndef ASC_PROFILE_TITLES_H
+#define ASC_PROFILE_TITLES_H
+static const char *profileTitles[]={"NO TITLE","Tournament Veteran","Last Fighter Standing","Power Tournament Champion","First Match","Arena Regular","Arena Veteran","Ten Victories","Rising Fighter","Elite Fighter","Tournament Legend","Battle Royale Ace","Power Tournament Legend","Seasoned Challenger","Arena Centurion","Victory Collector","Unstoppable","Master of Ki","Ascendant Elite","First Tournament Crown","Grand Tournament Champion","Battle Royale Legend","Power Tournament Master","First Arena Victory","Arena Champion","ggs","Ez","gs","gf","Die Easy","0 dmg","Over 9000","I Need an Adult","The Drink","Mr. Satan Approved","Next Time on Z","Training in 100G","Time Chamber Regular","Never Skip Leg Day","Untouchable","Still Charging","Full Power Spam","Power Beyond Power","Bean Emergency"};
+#endif

@@ -1,0 +1,4 @@
+Ascendant 1.0.0 - December 14, 2026
+Build Game, CGame and UI for both the desktop game and the corresponding Android revision. Update dedicated servers as well.
+Includes SOAR rendering continuity and the Map Studio vehicle spawn tables reader.
+Goku Black actively hunts opponents in Struggle, seeking nearby human and bot opponents while respecting allies and existing difficulty settings.

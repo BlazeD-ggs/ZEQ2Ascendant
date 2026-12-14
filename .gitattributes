@@ -1,0 +1,18 @@
+# Keep the original bytes of the mixed Windows and Android sources.
+* -text
+*.png binary
+*.jpg binary
+*.ico binary
+*.a binary
+*.lib binary
+*.jar binary
+*.dylib binary
+*.zipak binary
+/MinGW.sh text eol=lf
+/MacOSX.sh text eol=lf
+Android/q3e-base/gradlew text eol=lf
+ThirdParty/** linguist-vendored
+Engine/libs/** linguist-vendored
+Android/q3e-base/doom3/neo/externlibs/** linguist-vendored
+Android/q3e-base/Q3E/src/main/jni/depincs/** linguist-vendored
+Android/q3e-base/Q3E/src/main/jni/deplibs/** linguist-vendored

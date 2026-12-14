@@ -1,0 +1,21 @@
+ZEQ2 Ascendant Android 1.0.0-android.10
+The combined source tree includes the desktop code. Start with ../BUILDING.md.
+After generating the QVMs, run the following command from the repository root.
+  py -3.11 Android/tools/build_android.py PATH/TO/ZEQ2
+It writes Build/Android/ZEQ2-Ascendant-unsigned.apk. See ../BUILDING.md for signing.
+
+Manual alternative
+Use a separate clean copy of the Windows release's ZEQ2 directory as game data.
+Put the three built modules in its vm/ folder and in Android/q3e-base/idTech4Amm/src/main/assets/mobile-patch/vm/ before building.
+The packaged mobile-patch TrunksSuper portraits and tier 2 aura must match the release ZEQ2 copy. Keep this asset in place.
+Use Android SDK, JDK 17, Python 3.11, the NDK and build tools specified in q3e-base/gradle.properties. Use Build Tools 36.0.0 for the final zipalign and apksigner commands. From the Android folder run
+  cd q3e-base
+  gradlew :idTech4Amm:assembleRelease
+  cd ..
+Use the unsigned release APK. Build and embed all game assets before signing.
+  python tools/pack_android_base.py PATH/TO/ZEQ2 assets
+  python tools/embed_android_apk.py PATH/TO/unsigned.apk assets raw.apk
+  zipalign -P 16 -f 4 raw.apk aligned.apk
+  apksigner sign --ks YOUR_KEYSTORE --out Ascendant.apk aligned.apk
+  apksigner verify --verbose Ascendant.apk
+Only the last APK is installed on the device. The base ZIP and duplicate map are private build inputs.

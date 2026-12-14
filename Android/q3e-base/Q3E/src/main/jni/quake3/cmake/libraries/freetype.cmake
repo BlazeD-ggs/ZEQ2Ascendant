@@ -1,0 +1,17 @@
+if(NOT USE_FREETYPE)
+    return()
+endif()
+
+if(NOT BUILD_RENDERER_GL1 AND NOT BUILD_RENDERER_GL2)
+    return()
+endif()
+
+if(ANDROID AND TARGET freetype)
+    list(APPEND RENDERER_LIBRARIES freetype)
+    return()
+endif()
+
+find_package(Freetype REQUIRED)
+
+list(APPEND RENDERER_INCLUDE_DIRS ${FREETYPE_INCLUDE_DIRS})
+list(APPEND RENDERER_LIBRARIES ${FREETYPE_LIBRARIES})
