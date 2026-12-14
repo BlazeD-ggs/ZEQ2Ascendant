@@ -40,12 +40,13 @@ The game supports **English, Spanish and Portuguese**. [Installation guide / Gu�
 
 ## Source and credits
 
-The source for **v1.0.0** is attached to the release in two project archives. Players only need the Windows or Android download at the top of this page.
+For **v1.0.0**, use the [combined Windows and Android source](https://github.com/BlazeD-ggs/ZEQ2Ascendant/releases/download/v1.0.0/ZEQ2-Ascendant-v1.0.0-Combined-Source.zip) or clone the main branch. Follow the [build instructions](BUILDING.md). To run your build or package the Android game data, also extract the matching Windows game download.
 
-[Engine and game source](https://github.com/BlazeD-ggs/ZEQ2Ascendant/releases/download/v1.0.0/ZEQ2-Ascendant-v1.0.0-Source.zip) &nbsp; · &nbsp; [Android source](https://github.com/BlazeD-ggs/ZEQ2Ascendant/releases/download/v1.0.0/ZEQ2-Ascendant-v1.0.0-Android-Source.zip) &nbsp; · &nbsp; [SHA-256 checksums](https://github.com/BlazeD-ggs/ZEQ2Ascendant/releases/download/v1.0.0/SHA256SUMS.txt)
+[Combined source SHA-256](https://github.com/BlazeD-ggs/ZEQ2Ascendant/releases/download/v1.0.0/ZEQ2-Ascendant-v1.0.0-Combined-Source.sha256.txt) · [Original release checksums](https://github.com/BlazeD-ggs/ZEQ2Ascendant/releases/download/v1.0.0/SHA256SUMS.txt)
 
-To build the Android version, download both source archives and the matching Windows game data. Follow `BUILD.txt` in the Android source archive.
+The earlier separate source archives remain available for reference. GitHub’s automatic source archives for the original v1.0.0 tag predate the source import.
 
 ZEQ2 Ascendant builds on ZEQ2-Lite and id Tech 3. See `CREDITS_AND_LICENSES.txt` and `COPYING.txt` in the Windows distribution for credits and license terms.
 
 Dragon Ball and its characters belong to their respective rights holders. This non-commercial fan project is independent and has no official affiliation or endorsement.
+
